@@ -1,10 +1,10 @@
 {
-"updated": "2026-11-28 01:16 UTC",
+"updated": "2026-11-28 17:24 UTC",
 "last_run": {
 "searches": 80,
-"failed": 3,
-"headlines_read": 380,
-"new": 6
+"failed": 0,
+"headlines_read": 378,
+"new": 2
 },
 "items": [
 {
@@ -193,6 +193,23 @@
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2pxeEFzNnA4ZDNyanduUjhCWUV2NFVybXJDZ2FJXzZBTnBCMmtIVkJuNFRRSzhOaXFuM1VSRHlyYWlRcXg2SzVKcVdETTlFaW5zQVJoSjRVOUMwck1iWGNHVm9ybmFRTUNnbzlFRVBCZC01R2R4bDlPdlZDcnBuUnhsSVFTMFQtbkEydHZlX3ptZGJQMnZVb1hIczgzeWUyM3Y5SkQ1ejJNZFRIcVdxSlVrYW1hWU5uRnI3UXk2cW5rNFJ3c0VScEdzdFhlaFZM?oc=5",
 "score": 4,
 "found_by": "\"open finance\" UK"
+},
+{
+"id": "3c09ef7c5138",
+"date": "2026-11-26",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "What App Startups Can Learn From Open Banking’s Boom",
+"summary": "",
+"source": "TechRound",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XZmVFM0c0LUs1Q0FRRnV1cTBEVE1pSm5GSGFhQWotTjNGckI3bUJGMGJCNUVmX3N6azZDcHRZbnRVT3EwZE15MjhtQ1JIYV9uVFpaWVo5RXhJb0dXLTFVWVY5bnoxZU9UX3R5T3pxYUdndkRUSHhiaVZwZk93dw?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "16bcae23fc59",
@@ -1655,6 +1672,23 @@
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzJ1RXE2c3hfdEY1ZGNfa3pLT3ZkTDdUZHp5N2V5TlRLUXVVaWVGd0RoWkJGOFhuN2hBVl9ZR0oyU2V5VlJ6MmFJZ2MxQ0hCbEVuTGlXWjQtX0FuYklyV25ESWNES1Y4N1NScGdDekdaeE5xa0wtQWlvZFJ4WF84WmpSRVFQdU5iTk1TckFTejB5aWFEMGFRZEpYWUNtZ0x3OTlhSnZrWE50Yk10Y2ZkbllndDBwYzRrNm45VVQ1c2FNZHdySnRHT2l3dXpYelJuTm9PRTBrNA?oc=5",
 "score": 4,
 "found_by": "\"income verification\" open banking"
+},
+{
+"id": "7e7acd74b5bb",
+"date": "2026-11-13",
+"company": "ClearScore",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers share payment history to improve credit",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "ClearScore launches free UK rent reporting to all three credit bureaus",
+"summary": "",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b0e1fbddb4a3abdb9e29c7792694f&url=https%3a%2f%2fwww.finextra.com%2fpressarticle%2f111669%2fclearscore-launches-free-uk-rent-reporting-to-all-three-credit-bureaus&c=11716645651540421696&mkt=en-gb",
+"score": 5,
+"found_by": "\"rent reporting\" credit score UK"
 },
 {
 "id": "9a888e05020b",
