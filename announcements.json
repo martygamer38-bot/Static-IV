@@ -1,12 +1,29 @@
 {
-"updated": "2026-11-28 17:24 UTC",
+"updated": "2026-11-29 17:28 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 378,
+"headlines_read": 343,
 "new": 2
 },
 "items": [
+{
+"id": "fde2f595128c",
+"date": "2026-11-29",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Britain's Pay By Bank Boom Is Catching Up With What Nigeria Already Does",
+"summary": "",
+"source": "LEADERSHIP Newspapers",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1VMRU1lNlVvcE5UM1F0UWI0ajl2Mk42c3MxRERKdXRhZ1dMQzBsbGxOS1JrV0RzRVpWUi1RcEFGT0ppczVjYk9fY2NvWTlZMlBBZjhHVnJZVFNkWm5nTEZ2eGVUODE3ZVVWSkhlMzV1elpFVDJJSFB0WWtWWkUtX0kwN19lRjNTRUpiWExYdVV2am10dkItaW1R?oc=5",
+"score": 5,
+"found_by": "\"open banking\" UK"
+},
 {
 "id": "287203b935cc",
 "date": "2026-11-27",
@@ -5614,6 +5631,23 @@
 "summary": "Henderson Technology has introduced new functionality within its EDGEPoS system that enables forecourt retailers to automatically report fuel price changes to the UK Government’s Fuel Finder service ...",
 "source": "Bing News",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ad24f19f0af4630bbb456da1eb5d0b1&url=https%3a%2f%2fretailtimes.co.uk%2fhenderson-technology-launches-automated-fuel-finder-reporting-through-edgepos%2f&c=15392982679571893992&mkt=en-gb",
+"score": 6,
+"found_by": "\"Fuel Finder\""
+},
+{
+"id": "fd38b3881a52",
+"date": "2026-02-03",
+"company": "Fuel Finder",
+"what_it_does": "",
+"how_it_uses_smart_data": "Fuel Finder: shared fuel price data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Road fuels",
+"headline": "Fuel Finder goes live as forecourts begin mandatory real-time price reporting",
+"summary": "The government has officially launched its Fuel Finder scheme, requiring all UK forecourts to report real-time pump prices to boost transparency and competition. From this week, retailers must report ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c606583cb4e7ea611412bd2d28f4e&url=https%3a%2f%2fwww.thegrocer.co.uk%2fnews%2ffuel-finder-goes-live-as-forecourts-begin-mandatory-real-time-price-reporting%2f714863.article&c=17618186035526514312&mkt=en-gb",
 "score": 6,
 "found_by": "\"Fuel Finder\""
 },
