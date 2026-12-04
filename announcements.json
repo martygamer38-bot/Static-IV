@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-03 06:41 UTC",
+"updated": "2026-12-04 06:58 UTC",
 "last_run": {
 "searches": 80,
-"failed": 6,
-"headlines_read": 377,
-"new": 8
+"failed": 7,
+"headlines_read": 347,
+"new": 4
 },
 "items": [
 {
@@ -23,6 +23,40 @@
 "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFUtZ2ZUdXNRaWZJaG1pWkJvQzF1QTN5RUp3dEl2M0prSjk4UmthbmFZU0dEcWY2d0VtbmNBRHBrRGVpbkh3WnVQTTdhcE1HQ3VQaFFYbUY1cjVna2hJd2hsbFA0eHloR190ZFRKdXlvUnBUZ2hqN0VVX1FTV3lqemFmX3hTRktnUjVweVZteW94S2ZUQlZFRw?oc=5",
 "score": 4,
 "found_by": "\"upfront information\" property"
+},
+{
+"id": "fd8d2b9b162c",
+"date": "2026-12-03",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "PSD3 Adopted, FiDA on Ice: Open Banking's Reset Hits High Gear",
+"summary": "",
+"source": "FinanceX Magazine",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3FUYVVOQ0F4WVRKTThLM1FET1JEUmtOSXh3YUZ0WUY4akU4VE1veWJDekt0ZTFTOGxfQi0tWmpXd3ZYbFhtTEdpMEVlYWEwc08yaEJPMHNUZkowWGNvcjg2d25na2doMVViWUY3NGREMkRHSXhUdVZTOU5KUnJmYVNFSG53Ym1LNHhtb1pjN0h0bFhkemwxWF81VHBTSTZpbkZlNnpKSlZJcXlSMDRHVVRhNHJVRnI2ZGFEektwNnA5bWplZnR3?oc=5",
+"score": 4,
+"found_by": "\"open finance\" UK"
+},
+{
+"id": "af782c36bd48",
+"date": "2026-12-03",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed",
+"summary": "",
+"source": "American Banker",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFpkbmVodTFKQmhRRGF1NUdGV3pPbm5Bb3Vfb3hOUHhaWDVXQmpBektEcEV1c050M3otSDFLWkZkSTR2RUJCQkNlNVd1ZWM2c2VuTlNrYlFJREozT2YzRVZheF9MNzgxRHlSTVExd2Y0N3BacmFqNk1NdlNSVTJ6cVRGYktRZ05jTWR4MVFKSVd6alRyTHVGV2xGaEt3ZXBkT3J6UUpDbXZEWjdl?oc=5",
+"score": 4,
+"found_by": "\"customer-permissioned\" OR \"consumer-permissioned\" data"
 },
 {
 "id": "ec7cd7a50944",
@@ -57,6 +91,23 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZEFxclFEU2lqZnZtQ0FkVHRjYVlub0ZteUQyQjE1TjhDUzFVZXUyZk5DeFJDWDFoMFYyZ21xSjVESmxTMDJBbVc1Q1NHZTRVMnVNRm5HWlh4M054VjNKS3NsRlRHRkVtbV9XM2ZOeUhxQmhGTzV6R2E1RVNEcUdjREZfQ0d2ZldkNEFpQXgya1pQTG5WT3FMcGRXblRxMkFzLUJnbkM3aTZjWjg4R2RYNkpYOA?oc=5",
 "score": 5,
 "found_by": "\"open banking\" UK"
+},
+{
+"id": "f2a2a97f8cd9",
+"date": "2026-12-02",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Lending decisions using account data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Cross-sector",
+"headline": "Experian (LSE:EXPN) Could Be 16% Undervalued After Its UK Cashflow Data Launch",
+"summary": "",
+"source": "Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeXN1OGFXMU9LM3VwU2F5ejc1VjRWYXFwN3RINkxoTlBROFBGdUpnVlRNSExXcEF3azR2OXF4cHBHSnBxaE5mc0JtTU4tU2ptT2ZNT1E5TmN1T0FLSTlnWjZlSHZlckVabE1mQ282aGNQeXRfUUwyYzY4cWRhUGFQTEx2dWZ2WjRXdFJCbWRFOFhpR1ZHQnlIWUdYbVNoRVhUcnhVM200VFFsbHowb01DeEs3LW5CVzBBd3Q1SVpHMENBLVh6SDVWU0ItR1VIbGxmYlI4Smk1LVJ6Z9IB3wFBVV95cUxQdmdXUnlQbDFKbERkcWVySXUxYXNVMWxsRDV2UldrVWE4dElVcjVjcThJLTFHZVlaZEpueWF0V0NPdXBHbmloOWRtdHJvbWpFNU1FVHVVT2gtMGl1Y25xR2Y1aVZ4aXhfSHdjVENLcVF4c0MtMEJHQTV1bm5QY2szY3BNV0ZyV19xUHB5NGVLZ0otUVNGMEVDSml3MzVYM3M1YUUyNWxvY2M0SU1OODE3SmhRWFVpTVhTd1FEdEo5OVNNRkhhTm5GWlRmOTVSMzZCWTJpN1ZHa3hPZmNsRFMw?oc=5",
+"score": 5,
+"found_by": "\"customer-permissioned\" OR \"consumer-permissioned\" data"
 },
 {
 "id": "b06d58ce506a",
@@ -5718,6 +5769,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace2e3491aa4097b65894e265f1b4a3&url=https%3a%2f%2fwww.ibtimes.co.uk%2fuk-credit-card-ban-online-gambling-payments-1802207&c=10383597412623616347&mkt=en-gb",
 "score": 5,
 "found_by": "\"open banking\" UK"
+},
+{
+"id": "b1f9baa1e95b",
+"date": "2026-06-04",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Pay by Bank is fragmenting: That’s a sign it’s working — but there’s a catch",
+"summary": "Hot on the heels of Amazon, eBay has announced the introduction of Pay by Bank as a payment method in the UK. If there was ever any doubt, this signals that Pay by Bank is no longer an emerging ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1264434a37430b9e02fa3e6b5ebd1d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fcrypto%2farticles%2fpay-bank-fragmenting-sign-working-123133238.html&c=12284006289143028365&mkt=en-gb",
+"score": 5,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "1b1aae580934",
