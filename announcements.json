@@ -1,12 +1,46 @@
 {
-"updated": "2026-12-05 17:47 UTC",
+"updated": "2026-12-06 17:41 UTC",
 "last_run": {
 "searches": 80,
-"failed": 0,
-"headlines_read": 383,
-"new": 0
+"failed": 2,
+"headlines_read": 371,
+"new": 4
 },
 "items": [
+{
+"id": "dcc252a5a26c",
+"date": "2026-12-06",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Lending decisions using account data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Cross-sector",
+"headline": "Does Cashflow Data Bureau Launch Change The Bull Case For Experian Stock (LSE:EXPN)?",
+"summary": "",
+"source": "Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaTNXMVNxcjhVQ3FZcjI0LWxRSkRpb0dSQmxsV3lPYzVNZ3FscmhLSjk2Zzh0N1VGcWZ0NENDRXdlenp6RzlSMDNTZEFiSXZCU2xxeXN4WWhTZGxsOC1NdEd2NDcxT1FTZXZvTlJVVFNIY183Q09rcG1JYWRzaGtGNlBya3NsSXAyal9hSTdlaGNyVVo1eElpSWV4Q2RGdEtsTGczWmlyRXAzU3R5QzZiLVhmZUR6SEVOelZSZDhScFNSdFZhLUY2SmkydE5jbTNodGlGRml2QXdSeW5jSzZj0gHfAUFVX3lxTE1pM1cxU3FyOFVDcVlyMjQtbFFKRGlvR1JCbGxXeU9jNU1ncWxyaEtKOTZnOHQ3VUZxZnQ0Q0NFd2V6enpHOVIwM1NkQWJJdkJTbHF5c3hZaFNkbGw4LU10R3Y0NzFPUVNldm9OUlVUU0hjXzdDT2twbUlhZHNoa0Y2UHJrc2xJcDJqX2FJN2VoY3JVWjV4SWlJZXhDZEZ0S2xMZzNaaXJFcDNTdHlDNmItWGZlRHpIRU56VlJkOFJwU1J0VmEtRjZKaTJ0TmNtM2h0aUZGaXZBd1J5bmNLNmM?oc=5",
+"score": 4,
+"found_by": "\"customer-permissioned\" OR \"consumer-permissioned\" data"
+},
+{
+"id": "0dfb135ce818",
+"date": "2026-12-06",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Qatar Central Bank issues new open banking rules to transform digital financial services",
+"summary": "",
+"source": "Arabian Business",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcVMxNkRYbDl0TFJZdnB5UUJ0aVJFSXhUWVZ6bjJfdHlGS2l5SDk3ZF9jNGlOOE4wZjFDOEpURXBkV3BOR2xXUmQyNGZIMkNnSVJoNmlxMFFoZDVvNWhEalNwQkpTcVFyS05ISWxqSi1pX2xUUWJobHdrN2JKVjFlcDBjQk5iOUhsRllXdDZPZ1NrR08xUE5aMWVrem54SnhONWFoQm82ZlhjaXhmSG1Ra21rZVdtZkQ4YXRHQUVKYlh4TGExakJWSEE1Z1RjREF3R0E?oc=5",
+"score": 4,
+"found_by": "\"data sharing\" consumers fintech UK"
+},
 {
 "id": "8598ca0a2fdc",
 "date": "2026-12-04",
@@ -227,6 +261,23 @@
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYVpDY0g3NGlwY1dWbGZiVlBYUm1VT1Zfclp0TXd2dzRWRUwzbXVWMjItTTROVXNRdUpDRGRYRDJvU09hd1BjUHI5VFN0cFFMRkF6SEZaaXdwLTl1NVgtc2g4a2EydGtHT2xpLU1CSXhzS2dxV1k2SkdRWV94MU5UTHNIVlI2eXVGOEcwMkpnRWhmQjQ?oc=5",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "28cbde597a65",
+"date": "2026-12-01",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Lending decisions using account data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Why Is Experian (LSE:EXPN) Drawing Attention After Launching Its Cashflow Data Bureau for UK Lenders?",
+"summary": "",
+"source": "Kalkine Media",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ0htOVBsbkFHdU1NMjN3NFlLVFdFemRGNWRiME14elBiUEpvNjFKY1FYX1dsNURXNVpJYm4zTmhtSFpxZ0YyczR5SDN6QzJUS3JqSXExM0N6S05pMTJoR0ZLQVRRcHZRTmJKRkJRZ19rcEYtd0tEejQxTlNYZTQya3NXWHFueEE3QXhCRS1ZVDdFaWc3M19xX1haa1BYczlwSUpDR2NWbzNGWnd6Wl9DRkpKZVljRGdFLUpGVHRXNGtQNkp4UjM3V3o5V2J3Q3BVWmtSNlFGOXlQNDdoVllCN0xZZUY1Y0xqbHMzZA?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "d63886557216",
@@ -1755,6 +1806,23 @@
 "summary": "Pensions minister Torsten Bell has confirmed the pension dashboard is set to become publicly available next summer, bringing to an end the wait for the service. Speaking at an event on Thursday, Bell ...",
 "source": "Bing News",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aff93bf40664dc1899be105676c2afa&url=https%3a%2f%2fwww.cityam.com%2fpeople-and-organizations%2fpensions-dashboard%2f&c=3665260802196356253&mkt=en-gb",
+"score": 4,
+"found_by": "\"pensions dashboard\""
+},
+{
+"id": "4078f78f6842",
+"date": "2026-11-19",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Pensions dashboard: customer-requested pension data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Become an Independent member to bookmark this article",
+"summary": "Pensions minister Torsten Bell stated that the pensions dashboard, set to be provided through the government-backed MoneyHelper initiative, is anticipated to open to the public in summer 2027. These ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b159e113e9549e68790ed99a598d7c9&url=https%3a%2f%2fwww.independent.co.uk%2fmoney%2fpensions-dashboard-uk-check-retirement-b3087989.html&c=7195071554649360696&mkt=en-gb",
 "score": 4,
 "found_by": "\"pensions dashboard\""
 },
