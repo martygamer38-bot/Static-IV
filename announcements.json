@@ -1,12 +1,46 @@
 {
-"updated": "2026-12-13 01:01 UTC",
+"updated": "2026-12-14 00:35 UTC",
 "last_run": {
 "searches": 80,
-"failed": 40,
-"headlines_read": 67,
-"new": 0
+"failed": 1,
+"headlines_read": 330,
+"new": 2
 },
 "items": [
+{
+"id": "ded440e5021d",
+"date": "2026-12-13",
+"company": "Temu",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Temu integrates TrueLayer Pay by Bank across Europe",
+"summary": "",
+"source": "The Fintech Times",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1ROYS1UOHdKNEhBSE82VmhMTFY4ZkR5T1d1NnZCekRta2RyaWhxNTBDaW83LU4xeHlPNlFmcTB6SFZvOEJwSUJ4bzQ1SWpfV2hob1V0dmhucGRSVlBWX1U4QXMzMk1peFN0R2EyVU5OS1FQcDk2bGZBeGtRaXBtX29sU1B5SjBtOEoyeFVR?oc=5",
+"score": 6,
+"found_by": "\"pay by bank\""
+},
+{
+"id": "3832e2068489",
+"date": "2026-12-12",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "The payout race: how open banking turned casino withdrawals into a fintech battleground",
+"summary": "",
+"source": "BusinessCloud",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYjEzakxrZmktemNUZzEtejNLc0JGcDBhbFFQTDljMm5EbE9kY2NNdEpOZnNVUVZUQ2N3M05rWk5hWUVlajZaUFp4X0NYcEt3VXJzZVA5QWxaVGFkdDFqbjVvXzhkcGk5b0pPTWdpNkh6d3dldG1JdjBrZFVidnRIYWZBa0tXV0Q5UGkxV1dJWUxQMlBZUUNtaWRQam9WV2I0NlFubHRhNVZjRmFERFZVTFBLSkdobmI4ODdueQ?oc=5",
+"score": 5,
+"found_by": "\"open banking\" UK"
+},
 {
 "id": "24f8f10d8862",
 "date": "2026-12-11",
