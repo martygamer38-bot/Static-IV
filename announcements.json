@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-16 16:54 UTC",
+"updated": "2026-12-16 23:53 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 345,
-"new": 5
+"headlines_read": 357,
+"new": 1
 },
 "items": [
 {
@@ -227,6 +227,23 @@
 "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFlGTnNUejIxbzBFMUVoTno0UGtpSDMyd09DZW9ONjlWejlwRkYwVlBwb0EtM2E1ZFRpZjFad1daUlF2dU1uc1VQQjduRXJNWW9EbGRYR1VVbzg4b0JDbVJIWUxyWnZCUzB4NkhXVUVJVUF2cEZkWXRWbWhFZ1FVRDBuckxXTXR2OGFUMlZQa1BWZ3ItNXdqckdIbkstWHQ3a3FlN0N5SnFGQnBsQWNaM2VTdnI4aTJD?oc=5",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "d140f0e84ab2",
+"date": "2026-12-14",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking Deposits at Online Casinos and How Trustly Works",
+"summary": "",
+"source": "Fightful",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9ndjJ0TUViemhocjNlZW1nc1QzTHRhZXk3dk11YWxXT0ZQTGlvWHF6Uk44R0xoai1ockxjVnNYUEs2dEhORkpTZU8zV2ZfWHo5eHdZWm1rNms1cHJ0YTdSamtTUXJ5ZjFfUmdwWm5MdVZfY3ZndmxvNDFwZ005blpkbTRpZmhfS0I3MXJxNExiWWlyN3pvd1FB?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "ded440e5021d",
