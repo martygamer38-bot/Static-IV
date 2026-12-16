@@ -1,12 +1,46 @@
 {
-"updated": "2026-12-15 01:04 UTC",
+"updated": "2026-12-16 02:05 UTC",
 "last_run": {
 "searches": 80,
-"failed": 1,
-"headlines_read": 325,
-"new": 5
+"failed": 5,
+"headlines_read": 256,
+"new": 6
 },
 "items": [
+{
+"id": "526903777130",
+"date": "2026-12-15",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Fiserv Launches Real-Time Pay by Bank Capability With Walmart for Customer Purchases",
+"summary": "",
+"source": "Credit Union Daily",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1VXbmFoSkZkb1A0LVdMeXUtZTE2U1VvYlBXa3d5aDRsZ2pxSHpKRzY1N29Cc0VtTS1XbTU4cTRHbEpQZ29jZE5QdlVieUlpMXFDaVN4TnZ2eTVhSngyWHlFWGRQcm5FVjRwaXB0b3lQTUx0MHdna05aMFR2MTloOWQ1cW5OVlBZZ1I2V09od19RaWVJWnNrS01QaXE1Y3V2TkI3SEFmWjVpLVNn?oc=5",
+"score": 5,
+"found_by": "\"pay by bank\""
+},
+{
+"id": "4222e769a711",
+"date": "2026-12-15",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "How Brite Payments is Shaping the Future of Pay by Bank",
+"summary": "",
+"source": "FinTech Magazine",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb013RUFwdWNONWI5aFZYNzk2OEdfT0JNM3ZJWlhOejBNMmswX3FTRGN5WGZuN3JZN1ZWT3h2c3hvTm1fLW9jbjhWZTNPNXRwWDQtMkpYZFA3Q3N3VE1nelpFSzh6U1phWXhhOThpR2R1RWQ3TGRwVDFtZGhYM0dmYjJnZHo3aWgyNE1sZ3NxRzlIdw?oc=5",
+"score": 5,
+"found_by": "\"account-to-account payments\" UK"
+},
 {
 "id": "2394692a0991",
 "date": "2026-12-14",
@@ -91,6 +125,23 @@
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTZvcVpTM2NCQ0lYU25BRGRQQ2t2TXBBT3d0MkZRcEtiT2ZWUnd1MnhzMUx1THdHdF8yTUpkY3Ixa3ZQR3JBenpKdHc2ZDBQYmNVSFJRT1NqaWVjelN4X1FQTnNLSnN5VFY4Mkk5REVXSWlUdGJBQzRYVHRTSnJCRUd0NjlnQkF2bEhUeFBOMFo?oc=5",
 "score": 4,
 "found_by": "\"Fuel Finder\""
+},
+{
+"id": "bad66412a22a",
+"date": "2026-12-14",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Nacha Seeks Industry Input on Curbing Pay by Bank Fraud",
+"summary": "",
+"source": "PYMNTS.com",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFlGTnNUejIxbzBFMUVoTno0UGtpSDMyd09DZW9ONjlWejlwRkYwVlBwb0EtM2E1ZFRpZjFad1daUlF2dU1uc1VQQjduRXJNWW9EbGRYR1VVbzg4b0JDbVJIWUxyWnZCUzB4NkhXVUVJVUF2cEZkWXRWbWhFZ1FVRDBuckxXTXR2OGFUMlZQa1BWZ3ItNXdqckdIbkstWHQ3a3FlN0N5SnFGQnBsQWNaM2VTdnI4aTJD?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "ded440e5021d",
@@ -6723,6 +6774,23 @@
 "found_by": "\"pensions dashboard\""
 },
 {
+"id": "92eb573d6c6d",
+"date": "2026-09-02",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Pensions dashboard: customer-requested pension data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Pensions dashboard deadline and three other big pension changes coming",
+"summary": "Pension schemes and providers have until the end of October to connect to the dashboards system. The dashboards are designed to help workers track down old pension pots and, over time, view ...",
+"source": "what it means for you",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21f1a538bb49c6891c6062eb0af550&url=https%3a%2f%2fuk.finance.yahoo.com%2fnews%2fpensions-dashboard-deadline-three-other-085200790.html&c=16620805470683856513&mkt=en-gb",
+"score": 4,
+"found_by": "\"pensions dashboard\""
+},
+{
 "id": "3b3227c987e7",
 "date": "2026-08-28",
 "company": "",
@@ -7097,6 +7165,23 @@
 "found_by": "\"Fuel Finder\""
 },
 {
+"id": "6a942ea75a09",
+"date": "2026-02-07",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Fuel Finder: shared fuel price data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Road fuels",
+"headline": "I tried the Fuel Finder petrol price tool and found I was overpaying in 5 seconds",
+"summary": "A new Fuel Finder online tool has been launched, aimed at delivering savings for drivers. Fuel stations are now required to provide near real-time information on prices and fuel availability, updating ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21f1a188d94b34872e64e42713e715&url=https%3a%2f%2fwww.birminghammail.co.uk%2fmotoring%2fmotoring-news%2ftried-fuel-finder-petrol-price-33382340&c=13123164318142482500&mkt=en-gb",
+"score": 5,
+"found_by": "\"Fuel Finder\""
+},
+{
 "id": "fd38b3881a52",
 "date": "2026-02-03",
 "company": "Fuel Finder",
@@ -7197,6 +7282,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b08de68f2e14b8dbe2297ab33a86897&url=https%3a%2f%2fwww.autoexpress.co.uk%2fnews%2f368881%2fnew-fuel-finder-rules-save-motorists-ps40-year-petrol&c=903041916249851764&mkt=en-gb",
 "score": 5,
 "found_by": "\"Fuel Finder\""
+},
+{
+"id": "dcd68a384387",
+"date": "2026-01-15",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Pay by Bank Finds Momentum as Consumers Rethink Cards",
+"summary": "The logic is straightforward: Moving money directly from a consumer’s bank account to a merchant should be faster, cheaper and more secure than routing payments through card networks designed for the ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21f19d53b6451a8d694fc528c26196&url=https%3a%2f%2fwww.pymnts.com%2fnews%2fpayments-innovation%2f2026%2fpay-by-bank-finds-momentum-as-consumers-rethink-cards%2f&c=5412761651058405311&mkt=en-gb",
+"score": 4,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "8253258e2793",
