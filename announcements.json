@@ -1,12 +1,63 @@
 {
-"updated": "2026-12-16 23:53 UTC",
+"updated": "2026-12-17 12:41 UTC",
 "last_run": {
 "searches": 80,
-"failed": 0,
-"headlines_read": 357,
-"new": 1
+"failed": 4,
+"headlines_read": 358,
+"new": 5
 },
 "items": [
+{
+"id": "4dc0657cf3c3",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking fraud falls to GBP £543 as scams evolve",
+"summary": "",
+"source": "IT Brief UK",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcDkxczZmcjBrTlVDc1dmT1oxQ2ZuQm5wODBSQnhmMFZ4RG9uWVBCRHVnX1pobzBiLTk2R0NxbmI2SHE3ZUJxSDVVd2gxOFVIOHY2OFpFSF9tTmpTX01QZlZ5ZW9fdmpIaFduaGE3cTJIUGgtYmkwdTNrRzd4NXJMbkVvdzlZZw?oc=5",
+"score": 5,
+"found_by": "\"open banking\" UK"
+},
+{
+"id": "960742ddb347",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Manx Financial Launches Juno Hunt on Nov. 12, Proposes Open Banking Platform",
+"summary": "",
+"source": "TipRanks",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1hINGpGOHpKN2dxYjIxRXBYU09rang0eUpCTVdIV0JBUVczQnB6TXZ4TFdPeDJVWjctZVB2XzhycGxueVN6U1lqVDFvaU9QcC15LXFSRzZyeV9Ga2UtRGlUOVFBNFBodDZZaWNrSTBESThVcGYwdC1KTmVlWWNYQ0J5ejFOSE0zenBjTlJaWmZDX2hRay1uaElydWNEUDZ5VE9VVDVmMDRnS0JUMlQ1SUgzWUItU1lpWVJoMndJbDdJMTNq?oc=5",
+"score": 5,
+"found_by": "\"open banking\" UK"
+},
+{
+"id": "6669b13b94c6",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Is Real Time Pay By Bank Altering The Investment Case For Fiserv (FISV)?",
+"summary": "",
+"source": "Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcUMtRDdSRUFYU2F4UE5nZkNLYUNETDBXUWYxMlJjVGdEbGFFMGNWWEpwMC01UVhKVzdZS3A3T29wbHdORzU5eDJlM29KTTRmaHprY0M1MHNBMUxKcHBLdkF1U3VuRUhoZm9Jb2V1czlkNzhERjNfekFMZm00X0tNdTRGY0VnTzFqMkhJbkc5S3d1aWlMb3FveGxlQkVxd1ZRUFRMbEN1NEkwRWthMzRqVjVRcFNFRTAzY2ZYT1E0bEZmMC1hc3NJNFVJY2xiMTBEQ013UEJR0gHbAUFVX3lxTFBCa3FxVEJfcUlwd3pLUkFnVlUtTldxMUEzX29tQXJWTHNnMkthRThwanY4dFprZHFZME1md3RwNDlpbW1WMWFlcTVjWUl3OXpOOHcyazhaZmtBUE43ZUZhb0NMM0pPUTRjVmszQklFMlVON1psQk9ReGlmUDJBOGdCVERzZEhwTG13VmNGbFI3SnJYOVpfTEZXM2toR1R2UVI5Y1JyeUdZMjMtRHRoRzhJaFd5aURiQ1E5Z1AtN3dDRnVCTHdGUXNpSlhPR2ZUdURWYlpMUjJldzVvUQ?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
+},
 {
 "id": "ff95491ed796",
 "date": "2026-12-16",
@@ -23,6 +74,23 @@
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1cycEgyVGpPYktmUlRpN2hXVWFUWm9hTHZGM2wwRFF5aWNTSDBjeUZjTGZFSGN6NmgyY3l2a2hrSzZIZWhqYVlVTXhlR2lqazJzbGVtMUR6M2RYMDRVNnd1ekltUzdVTlVJYVloQnpqejR3T0JKRTRjNHgxSjhsakM4MWowdGpPdEJONElpNGVQOEtaZVZGOXNnRWJEdjJnMExfdkF5QXRKcUNqRFluS3RxY0lTQQ?oc=5",
 "score": 8,
 "found_by": "\"open banking\" UK"
+},
+{
+"id": "a3fd4d84b366",
+"date": "2026-12-16",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Open finance: customer-permissioned financial data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking Market - Global Size, Shares, Trends and Forecast 2026-2036 | Pay-by-Bank and Open Finance Opportunities Propel 16.2% CAGR Towards $61.04 Billion",
+"summary": "",
+"source": "Yahoo Finance",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX3Vuc3daaHQ4UVZJSVkyeWpzT2puV2dmSTBoOUxaMFBqVnBXcWFOcXRmV29DYXhVbTBOTlBZWXVlRUF4UkdrUzNDN2hyYkh6ZkJXdzZXUWxYMUF2REJuOGtqT1JhSzZhNzZ5T3RxTy1OU2ZlcHNFM052LTRMOGdPVHo4Q2FoZW0yZFh4TU9PSzU1WjY5VmNMWTUzU18?oc=5",
+"score": 8,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "0224c0e11960",
@@ -57,6 +125,23 @@
 "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZTF4ejVLZVd5WktGb1p3NmpZazRBbFRNenhmamlnNDdndVNheTBYNHpiaFBQeHNaS2tRRlZpQ2pqME5xMWNDQ0RLbTE4cjhFMnBveWZPOFE0YjJVMTRUdGhxYVVCMEZpQ0kxRzNoWnRkVFlvRDdHb0YyYldsWk5LVTNvcHRDdkI4WjFteFdnYmp3cmZRM0JHaU1PeGJpcjJudGhoanpSX3hPWkhtM29qU0hGMGVxUzh0UVkxNkVtVDlkTTJ5SG9EYkVyU3BBYmdZU3RYZk9IazlmeWxiQXYwZlViaUVscHNyakh1TjcyRFVTc1gzTTNCaFVwbEpVUnIzVnRyME8tUmJEbUF6Yzh4M210cjJ1UVJrYm1nRnNBR2dPUlNFX212VnNZT2lUdHRBR0lkOHEtOA?oc=5",
 "score": 4,
 "found_by": "\"material information\" property data"
+},
+{
+"id": "6372429c69a0",
+"date": "2026-12-16",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Fiserv and Walmart Give Banks a Reason to Back Pay by Bank",
+"summary": "",
+"source": "PYMNTS.com",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmZHTjhGdU44dzlsUnJSWXk5YktiQmdHTDFRWjNjVi1pWTNpZl9NN2F6amhfaG5HVXVidnhxWl9GTTNSbEgyYU1DUzVpd0Vmc0lHZ2doV1REcVVQWm1ITkw3ZGhiVmdfTGxLajFLcWVtNHNJZllMbmJGUHpLRnU3ZlVSZUdfcHM4S19OQndiTDlaQjRlWHg0YjAwaTFCdnlxMG1ZYXZ5d1otUmhoY3hidnVR?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "240905b4bb92",
