@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-17 12:41 UTC",
+"updated": "2026-12-17 19:37 UTC",
 "last_run": {
 "searches": 80,
-"failed": 4,
-"headlines_read": 358,
-"new": 5
+"failed": 1,
+"headlines_read": 373,
+"new": 3
 },
 "items": [
 {
@@ -57,6 +57,40 @@
 "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcUMtRDdSRUFYU2F4UE5nZkNLYUNETDBXUWYxMlJjVGdEbGFFMGNWWEpwMC01UVhKVzdZS3A3T29wbHdORzU5eDJlM29KTTRmaHprY0M1MHNBMUxKcHBLdkF1U3VuRUhoZm9Jb2V1czlkNzhERjNfekFMZm00X0tNdTRGY0VnTzFqMkhJbkc5S3d1aWlMb3FveGxlQkVxd1ZRUFRMbEN1NEkwRWthMzRqVjVRcFNFRTAzY2ZYT1E0bEZmMC1hc3NJNFVJY2xiMTBEQ013UEJR0gHbAUFVX3lxTFBCa3FxVEJfcUlwd3pLUkFnVlUtTldxMUEzX29tQXJWTHNnMkthRThwanY4dFprZHFZME1md3RwNDlpbW1WMWFlcTVjWUl3OXpOOHcyazhaZmtBUE43ZUZhb0NMM0pPUTRjVmszQklFMlVON1psQk9ReGlmUDJBOGdCVERzZEhwTG13VmNGbFI3SnJYOVpfTEZXM2toR1R2UVI5Y1JyeUdZMjMtRHRoRzhJaFd5aURiQ1E5Z1AtN3dDRnVCTHdGUXNpSlhPR2ZUdURWYlpMUjJldzVvUQ?oc=5",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "3ea357399b3c",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "PSD3 Adopted: Open Banking's 21-Month Countdown Begins",
+"summary": "",
+"source": "FinanceX Magazine",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmN5bHZJODJaNnlvTUVlN2hrN1Nud2FQWUJ5a2ExVFJsWllMY21rQ1QtWHU4VFhjSmtHN3JhQWZla1VXVDFUY1FILWJNRFJudnpyMXhqWjc4WnczdnBCNkFuY0U0Um9rMHZ5T2RFaFJURzE0X2pOSmQ4R2dUU292LUtoSldLZXltSG8xTEstQThrM0RWVXVJZnViWXp5YzBmVHR1bk1BYWJVcFhTcURPUXFKUkIwV1hjdkYtMXJB?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
+},
+{
+"id": "bcbbb70bd74c",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Manx Financial Group Targets Further Growth Through Open Banking Expansion, Shore Capital",
+"summary": "",
+"source": "DirectorsTalk Interviews",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3c3aXVXaGtOTDdfYUNGcU50MElEVkFFSks4MkltNVBzeVBNVmxRTm9LUnZ6NE5CQ0x6Q3AtOUE2VnlwUnZZMUJ6azUyTnBkRDBTd1ZVOF91R3U5clVoWURRME9HdUl0eXR1M3UtMzJ5Z1JiNlFCVHlpNFJvVU1ZMDNTSzd0WHUtOFg2THRpcndtOGt4ZVFneUtTR1c2VkdkMEJ0M1hpdTVYbGxqblg4d0xBTnhnc09UWmlfRzl5SngzNGNHcy1FMU1VZE1VNXlXZnFDaEF3?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "ff95491ed796",
@@ -8404,6 +8438,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace95bb1aed4f00ba6b3460ce5bb8dd&url=https%3a%2f%2finternetretailing.net%2ftoolstation-pioneers-pay-by-bank-online-payments-as-retailers-search-for-new-payment-experiences-24275%2f&c=4478745687337149151&mkt=en-gb",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "f9b8db011057",
+"date": "2021-12-02",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "How open banking turned banks into tech businesses",
+"summary": "Europe´s PSD2 and UK´s Open Banking Regulation established a new form of open banking, and some financial institutions are still working out what that means for them. The PSD2 regulation requires ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2439be7f6e4cfe979a2481014bd8bf&url=https%3a%2f%2fwww.ft.com%2fpartnercontent%2fntt-data%2fhow-open-banking-turned-banks-into-tech-businesses.html&c=5840211478328227076&mkt=en-gb",
+"score": 5,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "28470034eb80",
