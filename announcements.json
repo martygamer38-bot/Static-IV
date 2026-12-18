@@ -1,12 +1,80 @@
 {
-"updated": "2026-12-17 19:37 UTC",
+"updated": "2026-12-18 12:17 UTC",
 "last_run": {
 "searches": 80,
-"failed": 1,
-"headlines_read": 373,
-"new": 3
+"failed": 6,
+"headlines_read": 375,
+"new": 16
 },
 "items": [
+{
+"id": "7ef3b6f6155f",
+"date": "2026-12-18",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "iGaming payment leaders sceptical over Pay by Bank",
+"summary": "",
+"source": "IT Brief UK",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQm1uOHNRaGhDc0NmbDZXWXZ3cGdUdTBBREo2YlFaVHBNSDhkTzBVc2F5R3oxR1E0Xzl1S0E4b09ROXVrdWxEMGNpUG44TXJIS1NDWTMtR1FjbDNOUGhLMThibGhOMHJVSHZIY2NlU2NRckdmZlpoYmp5azFuZ0xiMHhkYno?oc=5",
+"score": 5,
+"found_by": "\"pay by bank\""
+},
+{
+"id": "0e74b09f7646",
+"date": "2026-12-18",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "\"Don't do the pay by bank option\": Traveller says Norse Airways took £3k, claimed bankruptcy — and her bank insurance won't cover her",
+"summary": "",
+"source": "www.mcgoo.com.au",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZFU5Z0Itd0Q2bkRxTF9MamlqbnZYajh4dFpKckhHb2t0bmdvVFlTUVlhWjNTMFRqQ0Y0YzlEUmp5djY4ZmZobHVFV0ZSTld5RWVUSmNWc1FjaHJmTGVjRDZ1dm5vNmVlM19VT29YUE01bnMxUDF5X0xvOVJRRXpLTmh1ZU8tM1BONC1Vd19YWWYyOGFsYlgzR3czS2FZdklPaVpJZG8wNDVBRGRlNFA3MUVlLVBNd0Rsd1BTcWZlMzFESnhESTdXa3pDNE5ZQUhhMVBHSlZWdnhKNUl2SVhhZUpBYlA?oc=5",
+"score": 5,
+"found_by": "\"pay by bank\""
+},
+{
+"id": "570d56600261",
+"date": "2026-12-18",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "iGaming Leaders Sceptical of Pay by Bank Adoption Compared to Other Digital Sectors",
+"summary": "",
+"source": "FF News",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
+},
+{
+"id": "cbbfe369ded4",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Beyond the FTSE 100: Manx Financial (LSE:MFX) Juno Hunt and Open Banking Lift Savings",
+"summary": "Manx Financial Group plans an integrated Open Banking savings platform, subject to FCA authorisation, after launching its AI-powered Juno Hunt savings comparison service.",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25240f2f0047e3a3eeaabbc65c558b&url=https%3a%2f%2fkalkinemedia.com%2fuk%2fstocks%2ffinancial%2fbeyond-the-ftse-100-manx-financial-lsemfx-juno-hunt-and-open-banking-lift-savings&c=6013020626454744813&mkt=en-gb",
+"score": 6,
+"found_by": "\"open banking\" UK"
+},
 {
 "id": "4dc0657cf3c3",
 "date": "2026-12-17",
@@ -93,6 +161,23 @@
 "found_by": "\"open banking\" UK"
 },
 {
+"id": "a32807c6636d",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Why Walmart is throwing its weight behind ‘pay by bank’",
+"summary": "",
+"source": "American Banker",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHY0WnNPSC14Q2dpdXFUT2I0UFdRR0NkTVEycnZNcHJZY3EyT2ZCdEtDY2xQZ2Zscl9pdXpxMkprczRhcWJYY0RxSVlRZHYtYU0xeU1BS2RFZ2RLemhkbU9RMDlOTzFYS0RMR182bjZOeHRxS29HLVVsS0lsVVROcFpJMmRPckZQU0EtbVNOUmtkTG56RHVQTnNSREg1MlU?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
+},
+{
 "id": "ff95491ed796",
 "date": "2026-12-16",
 "company": "",
@@ -176,6 +261,23 @@
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmZHTjhGdU44dzlsUnJSWXk5YktiQmdHTDFRWjNjVi1pWTNpZl9NN2F6amhfaG5HVXVidnhxWl9GTTNSbEgyYU1DUzVpd0Vmc0lHZ2doV1REcVVQWm1ITkw3ZGhiVmdfTGxLajFLcWVtNHNJZllMbmJGUHpLRnU3ZlVSZUdfcHM4S19OQndiTDlaQjRlWHg0YjAwaTFCdnlxMG1ZYXZ5d1otUmhoY3hidnVR?oc=5",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "91f738921cd4",
+"date": "2026-12-16",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Juno Hunt and proposed Open Banking expansion",
+"summary": "Comprehensive details of regulatory and non regulatory announcements from FTSE 100, 250, AIM and techMARK quoted companies ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25240f2f0047e3a3eeaabbc65c558b&url=https%3a%2f%2fwww.investegate.co.uk%2fannouncement%2frns%2fmanx-financial-group--mfx%2fjuno-hunt-and-proposed-open-banking-expansion%2f9930249&c=9235538426795532031&mkt=en-gb",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "240905b4bb92",
@@ -3663,6 +3765,23 @@
 "found_by": "\"smart data\" UK"
 },
 {
+"id": "8b96ac89b0d7",
+"date": "2026-11-11",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers moving their data between services",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Digital markets",
+"headline": "Information Also Wants to Be Expensive: Data Portability and the Open-Systems Creed",
+"summary": "Data portability is now a fixture of privacy and competition law, from the GDPR and the EU’s Digital Markets Act to new state laws in the United States. It is... Data portability is now a fixture of ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.pymnts.com%2fcpi-posts%2finformation-also-wants-to-be-expensive-data-portability-and-the-open-systems-creed%2f&c=16975481070522028111&mkt=en-gb",
+"score": 4,
+"found_by": "\"data portability\" UK"
+},
+{
 "id": "f6e693721908",
 "date": "2026-11-10",
 "company": "",
@@ -7080,6 +7199,23 @@
 "found_by": "\"income verification\" open banking"
 },
 {
+"id": "4740821c5ee7",
+"date": "2026-07-15",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Property data shared up front (homebuying)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Property",
+"headline": "Home movers back digital property packs: OPDA",
+"summary": "Consumers are ready to embrace digital solutions to tackle the delays, uncertainty and frustration that have long plagued the home buying and selling process, data from the Open Property Data ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25241c8e844837849456878fd0e513&url=https%3a%2f%2fwww.mortgagestrategy.co.uk%2fnews%2fhome-movers-back-digital-property-packs-opda%2f&c=11492751607657842020&mkt=en-gb",
+"score": 4,
+"found_by": "\"digital property pack\""
+},
+{
 "id": "9f66bb2f14d7",
 "date": "2026-07-14",
 "company": "",
@@ -7607,6 +7743,23 @@
 "found_by": "\"pay by bank\""
 },
 {
+"id": "611bb39b4db9",
+"date": "2025-08-19",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers moving their data between services",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Digital markets",
+"headline": "The rise of sovereign clouds: no data portability, no party",
+"summary": "The rise of sovereign clouds has become inevitable as regulatory demands, and geopolitical pressures push enterprises to rethink where their data resides. Localized cloud environments are increasingly ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.techradar.com%2fpro%2fthe-rise-of-sovereign-clouds-no-data-portability-no-party&c=16432903294474772815&mkt=en-gb",
+"score": 4,
+"found_by": "\"data portability\" UK"
+},
+{
 "id": "081577ced8b0",
 "date": "2025-07-22",
 "company": "",
@@ -7862,6 +8015,23 @@
 "found_by": "\"variable recurring payments\""
 },
 {
+"id": "641cb6c435fa",
+"date": "2025-05-01",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customer energy usage data (smart meters)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Energy",
+"headline": "Delays over smart meter data access 'disappointing'",
+"summary": "The Climate Change Advisory Council is calling on the Government to make the legal and regulatory changes needed so customers can easily access their smart meter data to help lower electricity bills ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25241eddf041188ed6e85d4036c0a0&url=https%3a%2f%2fwww.rte.ie%2fnews%2fireland%2f2025%2f0430%2f1510222-smart-meter-data%2f&c=17626232498895675875&mkt=en-gb",
+"score": 4,
+"found_by": "\"smart meter data\""
+},
+{
 "id": "02e47ed6aac7",
 "date": "2025-04-30",
 "company": "",
@@ -7979,6 +8149,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace32638f744670b9d0896de97785e1&url=https%3a%2f%2fwww.pymnts.com%2fdigital-payments%2f2025%2fopen-banking-ltd-to-support-uks-launch-of-variable-recurring-payments%2f&c=15027635671481608023&mkt=en-gb",
 "score": 11,
 "found_by": "\"variable recurring payments\""
+},
+{
+"id": "4092b938111e",
+"date": "2025-01-12",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Smart Data (named directly)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Cross-sector",
+"headline": "The importance of smart data is only set to grow",
+"summary": "What does 2025 hold for smart data innovation? Linda King, Chief of Strategy and Engagement at Edinburgh’s Smart Data Foundry (SDF), shares her insights. As a subsidiary of Edinburgh University, SDF ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25240d18784a8db3927f3c4451c2f4&url=https%3a%2f%2fwww.scotsman.com%2fbusiness%2fthe-importance-of-smart-data-is-only-set-to-grow-4939059&c=5748288170283697352&mkt=en-gb",
+"score": 5,
+"found_by": "\"smart data\" UK"
 },
 {
 "id": "be101228d15d",
@@ -8474,6 +8661,23 @@
 "found_by": "\"variable recurring payments\""
 },
 {
+"id": "7541b23a2cf9",
+"date": "2021-02-26",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers moving their data between services",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Digital markets",
+"headline": "data portability",
+"summary": "Data portability is the ability to move data among different application, programs, computing environments or cloud services. In a cloud computing context, data portability is one part of Cloud ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.techtarget.com%2fnews%2fdata-portability%2f862910%2f&c=12540251492873812715&mkt=en-gb",
+"score": 4,
+"found_by": "\"data portability\" UK"
+},
+{
 "id": "afb3b8f1a598",
 "date": "2020-11-17",
 "company": "",
@@ -8489,6 +8693,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace2e43f55f418ca1a8c510ebd073ef&url=https%3a%2f%2fwww.mirror.co.uk%2fnews%2fuk-news%2fsmart-meter-data-could-used-23032063&c=12589207481503802605&mkt=en-gb",
 "score": 4,
 "found_by": "\"smart meter data\""
+},
+{
+"id": "9dc46d372d17",
+"date": "2020-11-03",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Uses customer bank / transaction data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Koodoo and Credit Kudos to deliver digital mortgage applications through Open Banking",
+"summary": "Digital mortgage platform Koodoo has selected challenger credit reference agency Credit Kudos as Open Banking provider. Credit Kudos’ analysis and insights, based on real-time bank transaction data, ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25240f2f0047e3a3eeaabbc65c558b&url=https%3a%2f%2fwww.propertywire.com%2fnews%2fkoodoo-and-credit-kudos-to-deliver-digital-mortgage-applications-through-open-banking%2f&c=8077422544177350263&mkt=en-gb",
+"score": 7,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "261666ca4bf8",
@@ -8559,6 +8780,23 @@
 "found_by": "\"open banking\" UK"
 },
 {
+"id": "c127005b74f5",
+"date": "2019-09-05",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers moving their data between services",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Digital markets",
+"headline": "Facebook seeks guidance on data portability",
+"summary": "Facebook called on regulators and other experts to answer key questions to help it forge its strategy around protecting user privacy while meeting demand for increased data portability. In a ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.mobileworldlive.com%2fmeta%2ffacebook-seeks-guidance-on-data-portability%2f&c=2676551795423364396&mkt=en-gb",
+"score": 4,
+"found_by": "\"data portability\" UK"
+},
+{
 "id": "c86aeab63397",
 "date": "2019-01-03",
 "company": "",
@@ -8627,6 +8865,23 @@
 "found_by": "\"pensions dashboard\""
 },
 {
+"id": "7bdb6f37734d",
+"date": "2017-05-23",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers moving their data between services",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Digital markets",
+"headline": "Cloud data portability: Obstacles to it and how to achieve it",
+"summary": "The public cloud promises significant benefits in moving from a capital-based and technology-focused IT strategy to one where costs are based on operational expense (opex) and the headache of managing ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.computerweekly.com%2ffeature%2fCloud-data-portability-Obstacles-to-it-and-how-to-achieve-it&c=4668547743580955135&mkt=en-gb",
+"score": 4,
+"found_by": "\"data portability\" UK"
+},
+{
 "id": "a26bc0778f39",
 "date": "2016-05-25",
 "company": "",
@@ -8642,6 +8897,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb9e9625bc4b06a866e9b2bb887ba1&url=https%3a%2f%2fwww.professionalpensions.com%2fnews%2f2459468%2fpensions-dashboard-hosted-multiple-sites-recommends&c=12973752737562674793&mkt=en-gb",
 "score": 4,
 "found_by": "\"pensions dashboard\""
+},
+{
+"id": "f7ea0aa479a8",
+"date": "2008-01-08",
+"company": "Facebook",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customers moving their data between services",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Digital markets",
+"headline": "Facebook joins data portability working group",
+"summary": "Roula Khalaf, Editor of the FT, selects her favourite stories in this weekly newsletter. Bloggers are buzzing about Facebook’s decision today to dispatch a representative to join the DataPortability ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.ft.com%2fcontent%2f54a8c312-d5b6-3e6a-b01e-2d73ee2637b7&c=1773105576435574575&mkt=en-gb",
+"score": 5,
+"found_by": "\"data portability\" UK"
 }
 ]
 }
