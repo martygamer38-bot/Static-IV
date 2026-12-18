@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18 12:17 UTC",
+"updated": "2026-12-18 19:36 UTC",
 "last_run": {
 "searches": 80,
-"failed": 6,
-"headlines_read": 375,
-"new": 16
+"failed": 0,
+"headlines_read": 385,
+"new": 1
 },
 "items": [
 {
@@ -57,6 +57,23 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZVFwa2ZTdEppN2ZtSVBESVVRWkFxLVNia09uLTVjeUhXSHQxUldwR0NtdzBMUFlTeHpZLTlDQ0NKclBHd0haZDJLQU94ZHYybXNVcDVaQ1dpVTBNbXF3UUVKZTkxbHEzam9MZEkxNFpTTksyQy1iT0tvRXVLVlU0Ni1RLXl5TER3MzdpYk5fWnU0NUM5SWNzVVVUU3Jab1BQT01vUDBKX0NxM1Q5VTkyVE5YWQ?oc=5",
 "score": 4,
 "found_by": "\"open banking\" UK"
+},
+{
+"id": "c14b7f9be199",
+"date": "2026-12-18",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Payment leaders in iGaming may be nearly 3x more sceptical about Pay by Bank as other sectors",
+"summary": "",
+"source": "JBKlutse",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "cbbfe369ded4",
