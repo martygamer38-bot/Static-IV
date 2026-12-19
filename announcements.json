@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-18 19:36 UTC",
+"updated": "2026-12-19 14:53 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 385,
-"new": 1
+"headlines_read": 388,
+"new": 3
 },
 "items": [
 {
@@ -193,6 +193,23 @@
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHY0WnNPSC14Q2dpdXFUT2I0UFdRR0NkTVEycnZNcHJZY3EyT2ZCdEtDY2xQZ2Zscl9pdXpxMkprczRhcWJYY0RxSVlRZHYtYU0xeU1BS2RFZ2RLemhkbU9RMDlOTzFYS0RMR182bjZOeHRxS29HLVVsS0lsVVROcFpJMmRPckZQU0EtbVNOUmtkTG56RHVQTnNSREg1MlU?oc=5",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "aafc0a9fc6c4",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "RCS - Manx Financial Group - Juno Hunt and proposed Open Banking expansion",
+"summary": "",
+"source": "TradingView",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaGkybmJ6bGVoYVdDUzlwUHNIdzMzMWlKQ0RvQ1NQeVRnTHJEM2xTUVBKeEdCQXdnb3NpTHQ4bnF0R0JRSUlFc3ZvYUF5WThodzdxcjdJTTI1aU9hbzZJdXg2Z2stSVNsU1h2ckg4T3JYWjlMdWxjcGhIMlQxcE1NSXBiR3E0TUNXbU1CZUxnMDJxME5ZOS1leVJ5SXhWLVBLOWRvRFo2V3JTSGxtWng0TmQ1Um8tcUtGZW44RmxGbVZCRk1ockY0aUdpWmdsSVRFLVhWTVJabGpWekJQYnRF?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "ff95491ed796",
@@ -1024,6 +1041,23 @@
 "summary": "",
 "source": "The Paypers",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGVkVW1PY0RtVjF2eHh4TnZSZ2VZNlJfN2d5S1pVMDdGczhZUkk5U3JOR3ZkSWtSTG5taUMyc1RYUDNmV1BteWgweTExb3dSZkdTQ1NlMkZ3dXNISjFJUXhBRU1Fa3BhWThDV1dXMTRLSW9OYTYtRzRiUUtHaWIwU2l1akk2Y1dsOVFSQnlKSlJSdw?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
+},
+{
+"id": "0a4cb2814fa3",
+"date": "2026-12-09",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "No Card, No Wait: Fiserv Takes Walmart’s Pay by Bank Real-Time",
+"summary": "Fiserv has made Walmart's Pay by Bank real-time through its NOW Network, promising faster refunds and letting banks earn on payments that used to run over ACH.",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b269a3aa7b34ac79c2a5fdd27bfbd01&url=https%3a%2f%2fwww.globalbrandsmagazine.com%2fwalmart-real-time-pay-by-bank%2f&c=13074788013387153397&mkt=en-gb",
 "score": 4,
 "found_by": "\"pay by bank\""
 },
@@ -8538,6 +8572,23 @@
 "summary": "Digital receipts are becoming ever more prevalent throughout the UK, as increasing numbers of stores ditch paper receipts in favour of a more environmentally friendly alternative. The eco credentials ...",
 "source": "Bing News",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb3ad328864a5da63a392b6ec11781&url=https%3a%2f%2fretailtimes.co.uk%2fa-quarter-of-uk-retailers-now-exclusively-offer-digital-receipts-research-shows%2f&c=3293436052940001174&mkt=en-gb",
+"score": 4,
+"found_by": "\"digital receipts\" data UK"
+},
+{
+"id": "3fb286ca1b7b",
+"date": "2022-12-02",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customer purchase data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Retail",
+"headline": "Blackburn: NOUMI digital receipts plans concept launch",
+"summary": "An innovative Blackburn founded company is hoping to make paper receipts a ‘thing of the past’ ahead of a major launch. NOUMI was founded by Blackburn businessman Shakir Lincoln based on an idea he ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b269a796afe4343836383fe3bcf506a&url=https%3a%2f%2fwww.lancashiretelegraph.co.uk%2fnews%2f23166231.blackburn-noumi-digital-receipts-plans-concept-launch%2f&c=13454333051981932797&mkt=en-gb",
 "score": 4,
 "found_by": "\"digital receipts\" data UK"
 },
