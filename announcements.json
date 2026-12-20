@@ -1,12 +1,29 @@
 {
-"updated": "2026-12-19 14:53 UTC",
+"updated": "2026-12-20 15:05 UTC",
 "last_run": {
 "searches": 80,
-"failed": 0,
-"headlines_read": 388,
-"new": 3
+"failed": 1,
+"headlines_read": 329,
+"new": 1
 },
 "items": [
+{
+"id": "091baeca40d6",
+"date": "2026-12-19",
+"company": "MP",
+"what_it_does": "",
+"how_it_uses_smart_data": "Customer energy usage data (smart meters)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Energy",
+"headline": "MP power discom wins SKOCH Award for smart meter analytics",
+"summary": "Madhya Pradesh Poorv Kshetra Vidyut Vitran Company Ltd (MPPKVVCL) has won the SKOCH Award 2026 for using artificial intelligence and machine learning to analyse smart meter data and identify billing ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27ee738bcd46c388c22ed562c8bdec&url=https%3a%2f%2fwww.hindustantimes.com%2fgenesis%2fmp-power-discom-wins-skoch-award-for-smart-meter-analytics-101797681763782.html&c=4264966884053669461&mkt=en-gb",
+"score": 4,
+"found_by": "\"smart meter data\""
+},
 {
 "id": "7ef3b6f6155f",
 "date": "2026-12-18",
