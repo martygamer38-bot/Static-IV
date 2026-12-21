@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21 14:41 UTC",
+"updated": "2026-12-21 22:27 UTC",
 "last_run": {
 "searches": 80,
-"failed": 3,
-"headlines_read": 390,
-"new": 8
+"failed": 1,
+"headlines_read": 398,
+"new": 1
 },
 "items": [
 {
@@ -7367,6 +7367,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace2e3da45845c08ceba71be8408371&url=https%3a%2f%2fuk.finance.yahoo.com%2fnews%2fuk-search-data-portability-rules-221422433.html&c=10965293410201252422&mkt=en-gb",
 "score": 5,
 "found_by": "\"data portability\" UK"
+},
+{
+"id": "7a1bda4613d1",
+"date": "2026-07-09",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Account-to-account payments",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Digistore24 Launches Instant Bank Payments in US Market",
+"summary": "ST. PETERSBURG, Fla., July 9, 2026 /PRNewswire/ -- Digistore24, the industry-leading all-in-one online sales platform, today announced that Digistore24 Instant Bank Payments are now available for U.S.",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29a7b15ab94231a81d581eed2315b2&url=https%3a%2f%2fuk.finance.yahoo.com%2fnews%2fdigistore24-launches-instant-bank-payments-164100723.html&c=4121151845511712119&mkt=en-gb",
+"score": 4,
+"found_by": "\"instant bank payments\" launch UK"
 },
 {
 "id": "dee5e01f321b",
