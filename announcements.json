@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-21 22:27 UTC",
+"updated": "2026-12-22 13:44 UTC",
 "last_run": {
 "searches": 80,
-"failed": 1,
-"headlines_read": 398,
-"new": 1
+"failed": 0,
+"headlines_read": 405,
+"new": 9
 },
 "items": [
 {
@@ -7811,6 +7811,23 @@
 "found_by": "\"pay by bank\""
 },
 {
+"id": "2121fcae1927",
+"date": "2025-12-16",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "FCA supports new commercial scheme for variable recurring payments",
+"summary": "This content has been selected, created and edited by the Finextra editorial team based upon its relevance and interest to our community. VRPs are a form of payments instruction that allows customers ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e94143244bcbc2337c34dd2598c&url=https%3a%2f%2fwww.finextra.com%2fnewsarticle%2f47062%2ffca-supports-new-commercial-scheme-for-variable-recurring-payments&c=281829841888978641&mkt=en-gb",
+"score": 6,
+"found_by": "\"variable recurring payments\""
+},
+{
 "id": "8253258e2793",
 "date": "2025-11-26",
 "company": "",
@@ -7962,6 +7979,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ad24f0f18f54dcd8cb283651b5bd69d&url=https%3a%2f%2fwww.which.co.uk%2fpolicy-and-insight%2farticle%2fguest-article-how-can-we-ensure-smart-data-in-the-energy-sector-works-for-consumers-afOcH5X76kK8&c=410749207002278096&mkt=en-gb",
 "score": 7,
 "found_by": "\"smart data\" UK"
+},
+{
+"id": "6f64193b220a",
+"date": "2025-07-14",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Property data shared up front (homebuying)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Property",
+"headline": "Enforcement needed to uphold upfront information",
+"summary": "The CMA may need to impose fines to ensure the property market prioritises upfront material information in transactions At the recent annual roundtable hosted by the Council for Licensed Conveyancers ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7ebe2720425785007001d7a61bf9&url=https%3a%2f%2fwww.solicitorsjournal.com%2fsjarticle%2fenforcement-needed-to-uphold-upfront-information&c=15920054777831435217&mkt=en-gb",
+"score": 6,
+"found_by": "\"upfront information\" property"
 },
 {
 "id": "29dc5ef68600",
@@ -8219,6 +8253,23 @@
 "found_by": "\"pay by bank\""
 },
 {
+"id": "cd9f9f244298",
+"date": "2025-04-15",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Property data shared up front (homebuying)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Property",
+"headline": "'Upfront information saved our buyers thousands before the Stamp Duty change'",
+"summary": "With the Stamp Duty threshold changes on April 1, many buyers were eager to complete their property purchases during March to avoid increased tax payments. Redbrik Estate Agents, which operates in ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7ebe2720425785007001d7a61bf9&url=https%3a%2f%2fwww.thestar.co.uk%2fbusiness%2fupfront-information-saved-our-buyers-thousands-before-the-stamp-duty-change-5084385&c=2481852397973473273&mkt=en-gb",
+"score": 4,
+"found_by": "\"upfront information\" property"
+},
+{
 "id": "61a3f01db642",
 "date": "2025-03-10",
 "company": "",
@@ -8285,6 +8336,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace3269f80a4b37af8469e97b904bb9&url=https%3a%2f%2fwww.nottinghampost.com%2fnews%2fcost-of-living%2fpensionsdashboard-latest-one-stop-shop-9903415&c=6510741614386273813&mkt=en-gb",
 "score": 4,
 "found_by": "\"pensions dashboard\""
+},
+{
+"id": "e33b0852cb94",
+"date": "2025-01-26",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "FCA, PSR: Next steps for open banking",
+"summary": "The FCA and PSR have revealed plans to accelerate adoption of variable recurring payments. The UK regulators view is that variable recurring payments will help consumers to take greater control of ...",
+"source": "industry reaction",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e94143244bcbc2337c34dd2598c&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2ffca-psr-set-next-steps-185129319.html&c=5483432977130486208&mkt=en-gb",
+"score": 10,
+"found_by": "\"variable recurring payments\""
 },
 {
 "id": "9ac432f8dd59",
@@ -8763,6 +8831,23 @@
 "found_by": "\"open banking\" UK"
 },
 {
+"id": "3830612f5d98",
+"date": "2022-08-09",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Variable recurring payments could drive open banking",
+"summary": "For years now, fintechs and new digital banks have been taking market share from the big incumbents that are still held back by high-cost and inefficient legacy technology. But a helping hand from the ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e94143244bcbc2337c34dd2598c&url=https%3a%2f%2fwww.euromoney.com%2farticle%2f2agvq3i9vbwhi9wgm2c5c%2ffintech%2fvariable-recurring-payments-could-drive-open-banking%2f&c=3801151884204485739&mkt=en-gb",
+"score": 8,
+"found_by": "\"variable recurring payments\""
+},
+{
 "id": "cff1767ce5d2",
 "date": "2022-08-03",
 "company": "",
@@ -8831,6 +8916,23 @@
 "found_by": "\"account-to-account payments\" UK"
 },
 {
+"id": "6e92a84752a9",
+"date": "2022-02-22",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Property data shared up front (homebuying)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Property",
+"headline": "Buyers to get clearer upfront information in home-buying shake up",
+"summary": "All property listings will have to include full details on the property’s price, council tax band and tenure from May this year, in a major shake-up of the home buying process. The National Trading ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7ebe2720425785007001d7a61bf9&url=https%3a%2f%2fwww.mortgagestrategy.co.uk%2fnews%2fbuyers-to-get-clearer-upfront-information-in-home-buying-shake-up%2f&c=18180782409859879752&mkt=en-gb",
+"score": 4,
+"found_by": "\"upfront information\" property"
+},
+{
 "id": "be9f7750bced",
 "date": "2022-01-31",
 "company": "",
@@ -8863,6 +8965,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace95bb1aed4f00ba6b3460ce5bb8dd&url=https%3a%2f%2finternetretailing.net%2ftoolstation-pioneers-pay-by-bank-online-payments-as-retailers-search-for-new-payment-experiences-24275%2f&c=4478745687337149151&mkt=en-gb",
 "score": 4,
 "found_by": "\"pay by bank\""
+},
+{
+"id": "2a3434d37308",
+"date": "2021-12-02",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "How Businesses Can Approach Variable Recurring Payments",
+"summary": "If you’re on this page, I’m pretty sure you’re familiar with what open banking is and how it’s slowly and surely changing the way business is done, especially payments. One of the hottest subjects in ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e94143244bcbc2337c34dd2598c&url=https%3a%2f%2fwww.forbes.com%2fcouncils%2fforbesfinancecouncil%2f2021%2f12%2f02%2fhow-businesses-can-approach-variable-recurring-payments%2f&c=1741344907835037000&mkt=en-gb",
+"score": 8,
+"found_by": "\"variable recurring payments\""
 },
 {
 "id": "f9b8db011057",
@@ -8899,6 +9018,23 @@
 "found_by": "\"variable recurring payments\""
 },
 {
+"id": "e7e5caec60ab",
+"date": "2021-09-03",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking Challenge and Hackathon, Focused on Variable Recurring Payments, to Launch this Month",
+"summary": "Major brands in the Open Banking space have unveiled a new challenge: The VRP Hackathon. It’s organized by Open Future World, Ozone and UK Finance and supported by Accenture, Mastercard, VOLT and ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e94143244bcbc2337c34dd2598c&url=https%3a%2f%2fwww.crowdfundinsider.com%2f2021%2f09%2f179921-open-banking-challenge-and-hackathon-focused-on-variable-recurring-payments-to-launch-this-month%2f&c=9096704805975709897&mkt=en-gb",
+"score": 10,
+"found_by": "\"variable recurring payments\""
+},
+{
 "id": "7541b23a2cf9",
 "date": "2021-02-26",
 "company": "",
@@ -8914,6 +9050,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b252418caa045628b4a4f7aba759f09&url=https%3a%2f%2fwww.techtarget.com%2fnews%2fdata-portability%2f862910%2f&c=12540251492873812715&mkt=en-gb",
 "score": 4,
 "found_by": "\"data portability\" UK"
+},
+{
+"id": "53c6bbaf9663",
+"date": "2021-01-29",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking Implementation Entity or OBIE Introduces its Variable Recurring Payments and Sweeping Consultation Phase II",
+"summary": "The Open Banking Implementation Entity (OBIE) has introduced its variable recurring payments and sweeping consultation phase II. The OBIE, which was created by the UK’s Competition and Markets ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7e94143244bcbc2337c34dd2598c&url=https%3a%2f%2fwww.crowdfundinsider.com%2f2021%2f01%2f171719-open-banking-implementation-entity-or-obie-introduces-its-variable-recurring-payments-and-sweeping-consultation-phase-ii%2f&c=2073622346478470515&mkt=en-gb",
+"score": 9,
+"found_by": "\"variable recurring payments\""
 },
 {
 "id": "afb3b8f1a598",
