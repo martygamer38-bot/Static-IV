@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-22 20:45 UTC",
+"updated": "2026-12-23 13:25 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 409,
-"new": 3
+"headlines_read": 382,
+"new": 1
 },
 "items": [
 {
@@ -7435,6 +7435,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ad9f32fdbe8401e8c3a232952f49f08&url=https%3a%2f%2fwww2.ljworld.com%2fnews%2f2026%2fjul%2f08%2fbeyond-cashless-how-open-banking-and-instant-verification-are-disrupting-the-global-service-economy%2f&c=16542888823313728149&mkt=en-gb",
 "score": 4,
 "found_by": "\"income verification\" open banking"
+},
+{
+"id": "f39f03a26be1",
+"date": "2026-07-08",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Pensions dashboard: customer-requested pension data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Millions of people will soon be able to see all their pensions in one place as update issued",
+"summary": "A major update on a new tool that will make it easier for millions of people to keep track of their pensions has been issued. The pensions dashboard will allow people to see all their pension pots in ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bcb9379794a5b908937f2cc92e9f9&url=https%3a%2f%2fwww.mirror.co.uk%2fmoney%2fpensions-dashboard-update-launch-date-37404850&c=18398751059147838895&mkt=en-gb",
+"score": 4,
+"found_by": "\"pensions dashboard\""
 },
 {
 "id": "5d4b1b628174",
