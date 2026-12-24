@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-24 13:32 UTC",
+"updated": "2026-12-24 20:31 UTC",
 "last_run": {
 "searches": 80,
-"failed": 6,
-"headlines_read": 374,
-"new": 8
+"failed": 0,
+"headlines_read": 380,
+"new": 3
 },
 "items": [
 {
@@ -57,6 +57,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d1ea313b045c1845dcb63fdc181c9&url=https%3a%2f%2fwww.ftadviser.com%2fcontent%2f7ad7762c-aec0-48cd-835c-92e0732082b7&c=9605083770138579024&mkt=en-gb",
 "score": 4,
 "found_by": "\"pensions dashboard\""
+},
+{
+"id": "9207f8c066cd",
+"date": "2026-12-24",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking and AI Agents: HSBC, Wise and OBL Guidance",
+"summary": "",
+"source": "FinanceX Magazine",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDVBQl92WDh2SmIza2JkUHhjR3NnQTFaT1NYVHJmY1lhc2tMenpUeGtOSnd5bFFCNEFmWGZPYUtnSzU4bVpOeTlGeENGOHF4Wk1yWEUzZHVPal9kV2VXbk4zMHhhQTBqcFljbWJ3ZG9sX2E3eUpDSmZjbURjUWszQ21tb1AwbzFGbzdSMUVfWlY1Z1lUbGc?oc=5",
+"score": 4,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "530eed8e811b",
@@ -346,6 +363,23 @@
 "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaGkybmJ6bGVoYVdDUzlwUHNIdzMzMWlKQ0RvQ1NQeVRnTHJEM2xTUVBKeEdCQXdnb3NpTHQ4bnF0R0JRSUlFc3ZvYUF5WThodzdxcjdJTTI1aU9hbzZJdXg2Z2stSVNsU1h2ckg4T3JYWjlMdWxjcGhIMlQxcE1NSXBiR3E0TUNXbU1CZUxnMDJxME5ZOS1leVJ5SXhWLVBLOWRvRFo2V3JTSGxtWng0TmQ1Um8tcUtGZW44RmxGbVZCRk1ockY0aUdpWmdsSVRFLVhWTVJabGpWekJQYnRF?oc=5",
 "score": 4,
 "found_by": "\"open banking\" UK"
+},
+{
+"id": "877a01f57b16",
+"date": "2026-12-17",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Arden: BSP payment initiation proposal will not disrupt existing gaming payment methods - IAG",
+"summary": "",
+"source": "IAG – Inside Asian Gaming",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZDJpaUFKekZEY1RTakN1SFhuWDgtai0xQURuSWpsOHpBbDlPV3NWUzlySDNkQk45bUFJd2MtMy03cFJpNWc3Z1JDVnNFMFJvRy1yekhpQmtwRXJVVUQ3TVlVQ1BtNGFUNW5GeWVhV0JnWlN0Qkl6Zjl5RGVVZm10ZWlKT3g2enQ2U2huellxT1VEXzZjTkItQ1dGUTZSdHJvNG9GNzlQa0YtV1h3Q2g2T2k1UE9XRW8?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "ff95491ed796",
@@ -2641,6 +2675,23 @@
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc3VCa3NsWVlTazlTaGpQSXI5R1pMYVBpOVBOb0IzbUFkRVpPQ29vU1Njenk5NlVzckJleVBSc1JVRDM5UjdqRUVXQkpWTGJSZXRlblBsdDJQeGJTaWpnM0RLWDM1ZUNvcUotRkZpNDI5aUxKQkdvb3NrRnJ5blJpYXF2MTN0ZzROMnZES3RMcUhMQXI1aWk4ZUppY2JlTFR5NS01YQ?oc=5",
 "score": 4,
 "found_by": "\"open finance\" UK"
+},
+{
+"id": "c7a8adbd7278",
+"date": "2026-11-23",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Smart Data (named directly)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Cross-sector",
+"headline": "Black Friday deal helps travellers beat soaring roaming charges with a smart data switch",
+"summary": "Smartphones are an essential companion on modern holidays, but outdated network fees can quickly turn a dream getaway into an expensive headache ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d80ce945e4c70aad60e6d452011c7&url=https%3a%2f%2fwww.express.co.uk%2fpartner-stories%2fnews%2fuk%2f2264727%2fyesim-smart-data-switch-black-friday&c=2111671842187967359&mkt=en-gb",
+"score": 4,
+"found_by": "\"smart data\" UK"
 },
 {
 "id": "11a9e03d9a52",
