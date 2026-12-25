@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-25 13:22 UTC",
+"updated": "2026-12-25 20:28 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 362,
-"new": 0
+"headlines_read": 354,
+"new": 1
 },
 "items": [
 {
@@ -8489,6 +8489,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a7ebe2720425785007001d7a61bf9&url=https%3a%2f%2fwww.thestar.co.uk%2fbusiness%2fupfront-information-saved-our-buyers-thousands-before-the-stamp-duty-change-5084385&c=2481852397973473273&mkt=en-gb",
 "score": 4,
 "found_by": "\"upfront information\" property"
+},
+{
+"id": "503036e70085",
+"date": "2025-03-18",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Capital on Tap selects GoCardless for Variable Recurring Payments",
+"summary": "",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ed1a348004b1b91a1f31c4fef6a15&url=https%3a%2f%2fwww.finextra.com%2fpressarticle%2f104815%2fcapital-on-tap-selects-gocardless-for-variable-recurring-payments&c=10852966277986817213&mkt=en-gb",
+"score": 5,
+"found_by": "\"variable recurring payments\""
 },
 {
 "id": "61a3f01db642",
