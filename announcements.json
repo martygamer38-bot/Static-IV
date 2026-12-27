@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-26 15:33 UTC",
+"updated": "2026-12-27 15:54 UTC",
 "last_run": {
 "searches": 80,
 "failed": 2,
-"headlines_read": 351,
-"new": 0
+"headlines_read": 341,
+"new": 1
 },
 "items": [
 {
@@ -8827,6 +8827,23 @@
 "summary": "The Department for Work and Pensions (DWP) has published its pension dashboard guidance, revealing that the new deadline for pension firms to provide a connected service is due to fall on 31 October ...",
 "source": "Bing News",
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ace3269f80a4b37af8469e97b904bb9&url=https%3a%2f%2fwww.hrmagazine.co.uk%2fcontent%2fnews%2fpensions-dashboard-deadline-confirmed&c=6212949878696001169&mkt=en-gb",
+"score": 4,
+"found_by": "\"pensions dashboard\""
+},
+{
+"id": "0cc10fdd0758",
+"date": "2024-03-27",
+"company": "DWP",
+"what_it_does": "",
+"how_it_uses_smart_data": "Pensions dashboard: customer-requested pension data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "DWP announces start date for pensions dashboard connecting you to 'lost' pots",
+"summary": "The Department for Work and Pensions has announced a timeline for a pensions dashboard being set up - connecting claimants to their pots. The DWP says the pensions dashboards will allow people to view ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3134601e9c4b37ade1c583f12ecf5e&url=https%3a%2f%2fwww.birminghammail.co.uk%2fnews%2fcost-of-living%2fdwp-announces-start-date-pensions-28894290&c=5094204359516962699&mkt=en-gb",
 "score": 4,
 "found_by": "\"pensions dashboard\""
 },
