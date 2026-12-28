@@ -1,10 +1,10 @@
 {
-"updated": "2026-12-27 15:54 UTC",
+"updated": "2026-12-28 15:58 UTC",
 "last_run": {
 "searches": 80,
-"failed": 2,
-"headlines_read": 341,
-"new": 1
+"failed": 0,
+"headlines_read": 308,
+"new": 3
 },
 "items": [
 {
@@ -225,6 +225,23 @@
 "summary": "",
 "source": "JBKlutse",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fRnkyaEdtV1NRMDVWRG1FUGJDMmN4bkdMOXg0T1VjQ3BTYTJ2cGVNUFZweEZWaTFkaUVTRWFyOTNKa0xQcDlZRXMtZHJ3Tzd0bTRRNVNNclNtZ00tWnhUZEhVcGtRcTI3VE4xb0Zvcw?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
+},
+{
+"id": "727805e19cfe",
+"date": "2026-12-18",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "BSP payment initiation draft leaves current gaming deposits untouched, says Arden Consult",
+"summary": "",
+"source": "Asia Gaming Brief",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1U4T1AycnBPOU9nTHZMSnd0b0Z1S0NRb0hSS0YySEtRVkstd3lsMkh6ZExReXZQSDdtWWlxYmswZTJfNmFTSVFtQWdYMDEzc2ppdXRSNklyaFVkTzVZTWxkSmdtT0lTbmdsOHAwWTZGMjJVSmZ1MTdoVDJlcmoyZTdqWmVmNDFlLXBCSmk2R0hfQlBaaTBWZW1RVFhvZnppWkZwMFREZE5kaEpJWlhqV2FFU29SQV9reGpVOUZVb0lES09LcWNiXzQ0bGcyeC1PTXFF?oc=5",
 "score": 4,
 "found_by": "\"pay by bank\""
 },
@@ -8542,6 +8559,23 @@
 "found_by": "\"upfront information\" property"
 },
 {
+"id": "d06933a2b65e",
+"date": "2025-02-15",
+"company": "A",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Open finance: customer-permissioned financial data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "A government serious about growth must deliver true Open Finance",
+"summary": "I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Open banking has emerged as a remarkable success in the United Kingdom. Over 11 million ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3286c3f7064f7795aa0802792687ac&url=https%3a%2f%2fwww.standard.co.uk%2fbusiness%2fopen-finance-government-fintech-the-city-b1211264.html&c=13961302196666588691&mkt=en-gb",
+"score": 8,
+"found_by": "\"open finance\" UK"
+},
+{
 "id": "6e2a9e5dc447",
 "date": "2025-01-31",
 "company": "",
@@ -8727,6 +8761,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ad9f32fdbe8401e8c3a232952f49f08&url=https%3a%2f%2flondonlovesbusiness.com%2fkyc-and-open-banking-the-future-of-seamless-verification%2f&c=7407957200426344051&mkt=en-gb",
 "score": 4,
 "found_by": "\"income verification\" open banking"
+},
+{
+"id": "846e74411d66",
+"date": "2024-09-23",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Smart Data (named directly); Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Smart data isn’t just a buzzy phrase",
+"summary": "Smart data might not always grab the headlines, but it’s the unsung hero behind one of the most innovative developments in our economy: open banking, says Lord McNicol Smart data is the key to ...",
+"source": "it will revolutionise financial services sector",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3286bf4d01407ca96f30911d6fc97e&url=https%3a%2f%2fwww.cityam.com%2fsmart-data-isnt-just-a-buzzy-phrase-it-will-revolutionise-financial-services-sector%2f&c=18205482194510632920&mkt=en-gb",
+"score": 8,
+"found_by": "\"smart data\" UK"
 },
 {
 "id": "504224a865ea",
