@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-29 01:38 UTC",
+"updated": "2026-12-29 14:46 UTC",
 "last_run": {
 "searches": 80,
-"failed": 2,
-"headlines_read": 309,
+"failed": 4,
+"headlines_read": 250,
 "new": 1
 },
 "items": [
@@ -7911,6 +7911,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ad24f19f0af4630bbb456da1eb5d0b1&url=https%3a%2f%2fretailtimes.co.uk%2fhenderson-technology-launches-automated-fuel-finder-reporting-through-edgepos%2f&c=15392982679571893992&mkt=en-gb",
 "score": 6,
 "found_by": "\"Fuel Finder\""
+},
+{
+"id": "ff4742a4d00a",
+"date": "2026-02-27",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "UK has laid track for open banking, but failed to run trains",
+"summary": "The UK is losing its leadership in open banking, having “laid the rail track, but hesitated to run the trains”, the author of a landmark UK fintech report has warned. On the fifth anniversary of a UK ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33c79188a24eb5b51633cba131ce2e&url=https%3a%2f%2fwww.computerweekly.com%2fnews%2f366639612%2fUK-has-laid-track-for-open-banking-but-failed-to-run-trains&c=1860096461364439508&mkt=en-gb",
+"score": 6,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "14119352b47b",
