@@ -1,12 +1,29 @@
 {
-"updated": "2026-12-28 15:58 UTC",
+"updated": "2026-12-29 01:38 UTC",
 "last_run": {
 "searches": 80,
-"failed": 0,
-"headlines_read": 308,
-"new": 3
+"failed": 2,
+"headlines_read": 309,
+"new": 1
 },
 "items": [
+{
+"id": "8ab964583205",
+"date": "2026-12-28",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Smart Data (named directly)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Smart Data Habits for 1xbet Payments on the Go",
+"summary": "",
+"source": "TV Prefeito",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDYVR6SmZQZC05WHZHUmoyTC1qbWpuNnVjVTRvWnNfb0FtMTNyY3F6U3lvTW1JRmV6S08wb1ZZWFJ1cFNaN2xReEdNaEVUM3o0SE9WcW8xdVZnOGloeUxCdTdDRlRPbGE2RkhNOS1FMmhEcFZLT2dVYll3?oc=5",
+"score": 4,
+"found_by": "\"smart data\" UK"
+},
 {
 "id": "d29038e39f82",
 "date": "2026-12-24",
