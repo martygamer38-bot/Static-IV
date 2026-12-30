@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-30 13:54 UTC",
+"updated": "2026-12-30 21:08 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 269,
+"headlines_read": 277,
 "new": 1
 },
 "items": [
@@ -9152,6 +9152,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aeb3ad328864a5da63a392b6ec11781&url=https%3a%2f%2fretailtimes.co.uk%2fa-quarter-of-uk-retailers-now-exclusively-offer-digital-receipts-research-shows%2f&c=3293436052940001174&mkt=en-gb",
 "score": 4,
 "found_by": "\"digital receipts\" data UK"
+},
+{
+"id": "e9cf12ae08be",
+"date": "2022-12-19",
+"company": "Hargreaves Lansdown",
+"what_it_does": "",
+"how_it_uses_smart_data": "Pensions dashboard: customer-requested pension data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Financial services",
+"headline": "Hargreaves Lansdown selects Origo to connect to pensions dashboard",
+"summary": "Hargreaves Lansdown (HL) has chosen Origo to connect to the central digital architecture of the pensions dashboard and respond to citizens’ data requests. Origo Dashboard Connector enables pension ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3572ad1b834414a6dee8f7718b22c4&url=https%3a%2f%2fwww.moneymarketing.co.uk%2fnews%2fhargreaves-lansdown-selects-origo-to-connect-to-pensions-dashboard%2f&c=17988669623795772018&mkt=en-gb",
+"score": 5,
+"found_by": "\"pensions dashboard\""
 },
 {
 "id": "3fb286ca1b7b",
