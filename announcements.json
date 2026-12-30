@@ -1,12 +1,29 @@
 {
-"updated": "2026-12-29 21:47 UTC",
+"updated": "2026-12-30 13:54 UTC",
 "last_run": {
 "searches": 80,
-"failed": 5,
+"failed": 0,
 "headlines_read": 269,
-"new": 0
+"new": 1
 },
 "items": [
+{
+"id": "0ee768ea10aa",
+"date": "2026-12-29",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Open Banking’s Inbound Data Opportunity: How Banks Can Turn Account Connections Into Deposit Growth",
+"summary": "",
+"source": "Evotek JSC",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjYzaklUZkxReTVERzlHRE1RZWJpM3l6anZsdGVlRjE1bVIwel8yclU0RzFPVDY1S0JVU3puR0dUZE11emJ3YU9zOERHSk9FMW9xRnMwNlVFMmpMNGlTMVJTT1p6WFgzV2sxeHIxOUNrTklYNWFkTllDZGJtWVZXbC1Ya2hwbXlKemE1ZG4zZWt2dzZkQW5fMEdZTThZb196cm1mNnlwWkk5clp1LXoyNlRzYTh4WmtsWVJZ?oc=5",
+"score": 4,
+"found_by": "\"customer-permissioned\" OR \"consumer-permissioned\" data"
+},
 {
 "id": "8ab964583205",
 "date": "2026-12-28",
