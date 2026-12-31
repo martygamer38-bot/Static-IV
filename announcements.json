@@ -1,12 +1,29 @@
 {
-"updated": "2026-12-30 21:08 UTC",
+"updated": "2026-12-31 14:07 UTC",
 "last_run": {
 "searches": 80,
-"failed": 0,
-"headlines_read": 277,
+"failed": 4,
+"headlines_read": 267,
 "new": 1
 },
 "items": [
+{
+"id": "384767ceb7e0",
+"date": "2026-12-31",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "UK Financial Technology: How Open Banking Is Creating",
+"summary": "",
+"source": "businessnewsthisweek.com",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejRFVS00QjRPVGVWLWxORU5LSUM1MWtRZUw5dE5MYmttUkNTZW1LS0llMFg0c1ExbGxsVC1uUU40ZTBDeHljd2c2bHBKblhJMzFCakQwYk5tenhocC15MEVNOGtzTm1DRlF4Q0YtbHh0NXlINDl6ZEs2VGpfZ1RJRi1neHNxQnFta3lNZ3lFWjIzbDJranlXSlZxeVVtR3JNY3ZMUkdxaDR3NjBzSEUtdE9DQmlBVHFxZlY3cld1b2Qwb0d6cksyTEVSRjhkNWJyZkgwTzJKaEpHUQ?oc=5",
+"score": 5,
+"found_by": "\"open banking\" UK"
+},
 {
 "id": "0ee768ea10aa",
 "date": "2026-12-29",
