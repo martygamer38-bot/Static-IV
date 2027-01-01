@@ -1,12 +1,29 @@
 {
-"updated": "2027-01-01 14:45 UTC",
+"updated": "2027-01-01 21:39 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 258,
-"new": 0
+"headlines_read": 262,
+"new": 3
 },
 "items": [
+{
+"id": "87c412729824",
+"date": "2027-01-01",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "iGaming payment leaders more sceptical of Pay by Bank than peers",
+"summary": "",
+"source": "The Fintech Times",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1AtZkpiM2tJTTh0eVFuZTlrbTQwWnlGRzlValJtUGJYb2FVYThVdVVQNU5fNTVjdHh4U09YWlhSTjdlMjdMXzM4Q1E4YS0wRUt5WmJHdm9xNDY4YVZXbjN3bXgwNG9BbWZ6UlRxZ2ZrSW1qYU95dkpQaWFqdDEtTnk3YWk4ZWNadmNpVkFVRldEbXNmNGt4eG9R?oc=5",
+"score": 5,
+"found_by": "\"open finance\" UK"
+},
 {
 "id": "384767ceb7e0",
 "date": "2026-12-31",
@@ -25,6 +42,23 @@
 "found_by": "\"open banking\" UK"
 },
 {
+"id": "d094ea2999a6",
+"date": "2026-12-31",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Smart Data (named directly)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Cross-sector",
+"headline": "Vontobel Fund - Smart Data Equity (WYDG.F) Seasonal returns chart",
+"summary": "",
+"source": "Yahoo Finance UK",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JMVpWVEF1X1NBcjhmZHdQaGFlSHl3aUpXamtsalNHbWp3RFkyNk9CYWQzNWdybXc5bmJZdGxOYTZ5NkhWWk1KOTFNNTVia1VzdzFOa3Y2eUg2S28zc0VENklsSjE?oc=5",
+"score": 5,
+"found_by": "\"smart data\" UK"
+},
+{
 "id": "0ee768ea10aa",
 "date": "2026-12-29",
 "company": "",
@@ -40,6 +74,23 @@
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjYzaklUZkxReTVERzlHRE1RZWJpM3l6anZsdGVlRjE1bVIwel8yclU0RzFPVDY1S0JVU3puR0dUZE11emJ3YU9zOERHSk9FMW9xRnMwNlVFMmpMNGlTMVJTT1p6WFgzV2sxeHIxOUNrTklYNWFkTllDZGJtWVZXbC1Ya2hwbXlKemE1ZG4zZWt2dzZkQW5fMEdZTThZb196cm1mNnlwWkk5clp1LXoyNlRzYTh4WmtsWVJZ?oc=5",
 "score": 4,
 "found_by": "\"customer-permissioned\" OR \"consumer-permissioned\" data"
+},
+{
+"id": "982589db189c",
+"date": "2026-12-28",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Tarabut Acquires Servable, Accelerating AI-Driven Open Banking in MENA Region",
+"summary": "",
+"source": "Arageek",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3pvaXFyS1lkZHNCNGp1aXUyaWFmZlVka3Y1cXRJa2g2bkxsVk5ySF92Ykh2VDVpVHRNd3Bsc2x6eTdMc0gxbWI4a0NPMEZUMDRGNWgyQjl1S2ptRnN1dkZQYjcwcDhpbTlNNVR0dXFkVkt6XzkyMjVxS1FwdTBxVU9TZ3JDWnlPa0xpNmVBVTJaZFBkSUw2cjdfekxBcThqWEd6SUNn?oc=5",
+"score": 5,
+"found_by": "\"income verification\" open banking"
 },
 {
 "id": "8ab964583205",
