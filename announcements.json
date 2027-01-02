@@ -1,12 +1,29 @@
 {
-"updated": "2027-01-01 21:39 UTC",
+"updated": "2027-01-02 16:00 UTC",
 "last_run": {
 "searches": 80,
 "failed": 0,
-"headlines_read": 262,
-"new": 3
+"headlines_read": 255,
+"new": 4
 },
 "items": [
+{
+"id": "f8d40c034003",
+"date": "2027-01-02",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "GoCardless embeds Direct Debit and open banking in Tekton's ZOEY",
+"summary": "",
+"source": "The Fintech Times",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHNEdmFvTHViLUlvb2hEdjNwWG9mTnFXQ1YyMVYxTU1kWkNhTEFwMFJwa3VBczkxYXlVUlZMMk93MWZYNHQxWDFXVUlXZjV4QWF3dnN1dWV4MXJUMUdLM0JrSXN4RHNHMVRaQmpxZnJWNUt1VC1EUzkzQWFQTnBPWG15ZFhab2Y3VlhLYnpMMnZsM0IyOGNSclNhNTMxUQ?oc=5",
+"score": 5,
+"found_by": "\"open banking\" UK"
+},
 {
 "id": "87c412729824",
 "date": "2027-01-01",
@@ -108,6 +125,23 @@
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDYVR6SmZQZC05WHZHUmoyTC1qbWpuNnVjVTRvWnNfb0FtMTNyY3F6U3lvTW1JRmV6S08wb1ZZWFJ1cFNaN2xReEdNaEVUM3o0SE9WcW8xdVZnOGloeUxCdTdDRlRPbGE2RkhNOS1FMmhEcFZLT2dVYll3?oc=5",
 "score": 4,
 "found_by": "\"smart data\" UK"
+},
+{
+"id": "415fd8f42ee1",
+"date": "2026-12-28",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open finance: customer-permissioned financial data; Bank payments made with customer permission (open banking)",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Lean Technologies Pioneers ‘Pay by Bank’ Under UAE’s New Open Finance Era",
+"summary": "",
+"source": "Arageek",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYm5ULUNTbWVtakdSa2hNTE5ueldqQlM2dk9uejdRbmpHZGNKOGlWRnctdUdxZzMtUkpSeWhfZGVYVldMZmtwV1EtNUd3Rl9RN3NQWW1jYk5DNldTUGQwX0tKaHZwOVZmcUh3cUtmN1lleXZiWFY2bGFDeWh4TEVCM3JNR3Z5djdsNlVBbjJ5R05KakpQeHlyeEpkMm95UQ?oc=5",
+"score": 4,
+"found_by": "\"pay by bank\""
 },
 {
 "id": "d29038e39f82",
@@ -9069,6 +9103,23 @@
 "found_by": "\"variable recurring payments\""
 },
 {
+"id": "7e0dfb616461",
+"date": "2023-11-28",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "The future of open banking",
+"summary": "Following the Government’s recent commitments in the Autumn Statement and the recommendations outlined in the Future of Payments Review, which set out a national payments vision, the future is looking ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b391ebb9d42417f822987896fb80a60&url=https%3a%2f%2fwww.business-reporter.co.uk%2ffinance%2fthe-future-of-open-banking&c=3791619971384210334&mkt=en-gb",
+"score": 4,
+"found_by": "\"open banking\" UK"
+},
+{
 "id": "266faf669408",
 "date": "2023-09-25",
 "company": "",
@@ -9339,6 +9390,23 @@
 "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ad4c2c9deaf4236b750ba4ae3f48182&url=https%3a%2f%2fwww.computerweekly.com%2fnews%2f252523436%2fUK-smart-meter-data-traffic-set-to-grow-five-fold-in-coming-years&c=9206247050425144590&mkt=en-gb",
 "score": 5,
 "found_by": "\"smart meter data\""
+},
+{
+"id": "d4c03a75cec9",
+"date": "2022-05-14",
+"company": "",
+"what_it_does": "",
+"how_it_uses_smart_data": "Open banking: customer-permissioned bank data; Consent-based data use",
+"hq": "",
+"size": "",
+"turnover": "",
+"sector": "Banking (payments)",
+"headline": "Ensuring fair treatment for Open Banking customers",
+"summary": "LSE research identified important gaps in the regulation of Open Banking and customer consent for the use of their data, which resulted in better protections for consumers. Open Banking and the ...",
+"source": "Bing News",
+"url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b391ebb9d42417f822987896fb80a60&url=https%3a%2f%2fwww.lse.ac.uk%2fResearch%2fresearch-impact-case-studies%2f2021%2fensuring-fair-treatment-for-open-banking-customers&c=1337774610665968155&mkt=en-gb",
+"score": 6,
+"found_by": "\"open banking\" UK"
 },
 {
 "id": "04b1c55be1a5",
